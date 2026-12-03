@@ -24,7 +24,7 @@
   "dependencies": {
     "@red-cup-engineering/computer-file-engineering-services-section": "^0.8.8",
     "@red-cup-engineering/http-engineering-services-section": "^0.6.6",
-    "@red-cup-engineering/json-engine": "^0.5.5",
+    "@red-cup-engineering/json-engine": "0.5.5-dev.0",
     "@red-cup-engineering/node-js-function-engineering-services-section": "^0.5.4",
     "@red-cup-engineering/semiotic-content-address-system": "0.1.9",
     "@red-cup-engineering/signcell": "^0.18.0 || 0.18.1-dev.0",
