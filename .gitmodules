@@ -6,7 +6,3 @@
 	path = services/cloudflare-activitystreams-engineering-services-section
 	url = https://github.com/red-cup-engineering/cloudflare-activitystreams-engineering-services-section.git
 	branch = main
-[submodule "services/linux-cloudflare-authentication-cell"]
-	path = services/linux-cloudflare-authentication-cell
-	url = https://github.com/red-cup-engineering/linux-cloudflare-authentication-cell.git
-	branch = main
